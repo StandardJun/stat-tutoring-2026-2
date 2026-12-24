@@ -216,7 +216,10 @@
     {
       "n": 12,
       "date": "12/2",
-      "topic": "기말 범위 리뷰와 문제풀이"
+      "topic": "기말 범위 리뷰와 문제풀이",
+      "week": null,
+      "done": true,
+      "link": "library.html#final-mock"
     },
     {
       "exam": "기말고사",
